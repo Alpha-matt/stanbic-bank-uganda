@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Loan Application | Stanbic Bank Uganda</title>
+    <link rel="stylesheet" href="dlac.css">
+</head>
+<body>
+    <header>
+        <h1>Stanbic Bank Uganda</h1>
+        <nav>
+            <a href="Loan Products Page.html">Loan Products</a>
+            <a href="personal-loan.html" class="active">Personal Loan Application</a>
+        </nav>
+    </header>
+    <div class="form-container">
+        <form action="#" method="POST">
+            
+            <fieldset>
+                <legend>Personal Loan Application</legend>
+
+                <div class="form-row">
+                    <div class="form-group" style="flex: 0 0 130px;">
+                        <label for="title">Title *</label>
+                        <select id="title" name="title" required>
+                            <option value="" disabled selected>-- Select --</option>
+                            <option value="Mr">Mr</option>
+                            <option value="Mrs">Mrs</option>
+                            <option value="Ms">Ms</option>
+                            <option value="Dr">Dr</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="firstname">First Name *</label>
+                        <input type="text" id="firstname" name="firstname" required placeholder="e.g. Grace">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="lastname">Last Name *</label>
+                        <input type="text" id="lastname" name="lastname" required placeholder="e.g. Namubiru">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="+256 700 123456">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="name@example.com">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="district">District of Residence *</label>
+                        <select id="district" name="district" required>
+                            <option value="" disabled selected>-- Select District --</option>
+                            <option value="Kampala">Kampala</option>
+                            <option value="Wakiso">Wakiso</option>
+                            <option value="Mukono">Mukono</option>
+                            <option value="Jinja">Jinja</option>
+                            <option value="Gulu">Gulu</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="salary">Monthly Salary (UGX) *</label>
+                        <input type="number" id="salary" name="salary" required min="300000" placeholder="e.g. 1500000">
+                    </div>
+                </div>
+
+                <p style="background:#EAF3DE; color:#27500A; padding:8px; border-radius: 4px; font-size: 13.5px; font-weight: bold; margin-bottom: 20px;">
+                    You appear eligible for this loan.
+                </p>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="loan_amount">Loan Amount Requested (UGX) *</label>
+                        <input type="number" id="loan_amount" name="loan_amount" required min="1000000" placeholder="e.g. 10000000">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="repayment_period">Repayment Period *</label>
+                        <select id="repayment_period" name="repayment_period" required>
+                            <option value="" disabled selected>-- Select Duration --</option>
+                            <option value="12">12 Months</option>
+                            <option value="24">24 Months</option>
+                            <option value="36">36 Months</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="loan_purpose">Loan Purpose *</label>
+                    <select id="loan_purpose" name="loan_purpose" required>
+                        <option value="" disabled selected>-- Select Purpose --</option>
+                        <option value="School Fees">School Fees</option>
+                        <option value="Medical">Medical</option>
+                        <option value="Home Improvement">Home Improvement</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                
+                <div class="checkbox-group">
+                    <input type="checkbox" id="declaration" name="declaration" required>
+                    <label for="declaration">I confirm that the information provided is accurate.</label>
+                </div>
+
+            </fieldset>
+
+            <button type="submit" class="btn-submit" style="margin-top: 25px;">Submit Application</button>
+
+        </form>
+    </div>
+
+    <footer>
+        <p><strong>Stanbic Bank Uganda Limited</strong> is regulated by the Bank of Uganda.</p>
+        <p>&copy; 2026 Stanbic Bank Uganda. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
